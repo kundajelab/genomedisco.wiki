@@ -1,1 +1,3 @@
-Welcome to the genomedisco wiki!
+Let's walk through an example where we compute reproducibility using multiple methods. At the end of it, you will obtain a file that contains reproducibility computed using genome disco, hicrep and hic-spector. That way, you can inspect all three scores to get a complete picture.
+
+For your reference, we have included a script that contains all the steps performed here.  Feel free to modify that script for your needs
