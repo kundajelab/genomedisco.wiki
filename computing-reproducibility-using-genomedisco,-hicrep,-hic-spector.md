@@ -4,6 +4,6 @@ For your reference, we have included a script that contains all the steps perfor
 
 You will need the following:
 
-- *Samples File*. A file describing your samples. It should contain two columns: sample name ( a unique name for each sample) and the file corresponding to the sample. 
-- *Comparisons File*. A file describing your comparisons.  it should contain two columns:  the sample name for the first and second sample that you want to compare
+- **Samples File**. A file describing your samples. It should contain two columns: sample name ( a unique name for each sample) and the file corresponding to the sample. 
+- **Comparisons File**. A file describing your comparisons.  it should contain two columns:  the sample name for the first and second sample that you want to compare
 
