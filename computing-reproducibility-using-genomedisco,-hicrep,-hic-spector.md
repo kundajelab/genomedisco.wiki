@@ -1,10 +1,12 @@
+
 Let's walk through an example where we compute reproducibility using multiple methods. At the end of it, you will obtain a file that contains reproducibility computed using genome disco, hicrep and hic-spector. That way, you can inspect all three scores to get a complete picture.
 
 The code used here is in: https://github.com/kundajelab/genomedisco/tree/master/paper_analysis/2017-02-05/all_methods
 
 For your reference, we have included a script that contains all the steps performed here (https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-02-05/all_methods/example.sh).  Feel free to modify that script for your needs.
 
-You will need the following:
+Input files
+===
 
 - **Samples File**. A file describing your samples. It should contain two columns: sample name ( a unique name for each sample) and the file corresponding to the sample. An example is https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-02-05/all_methods/example_samples.txt
 ```
