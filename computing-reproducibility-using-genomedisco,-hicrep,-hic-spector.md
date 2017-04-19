@@ -7,7 +7,8 @@ For your reference, we have included a script that contains all the steps perfor
 
 Setting up 
 ===
-To be able to run this example, Make sure you have all required software.
+
+To be able to run this example, make sure you have all required software.
 
 *hicrep*
 
