@@ -5,6 +5,10 @@ The code used here is in: https://github.com/kundajelab/genomedisco/tree/master/
 
 For your reference, we have included a script that contains all the steps performed here (https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-02-05/all_methods/example.sh).  Feel free to modify that script for your needs.
 
+Setting up 
+===
+To be able to run this example, modify the file `methods_bashrc`
+
 Input files
 ===
 
