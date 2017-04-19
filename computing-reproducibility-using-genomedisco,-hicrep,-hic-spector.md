@@ -7,7 +7,19 @@ For your reference, we have included a script that contains all the steps perfor
 
 Setting up 
 ===
-To be able to run this example, modify the file `methods_bashrc`
+To be able to run this example, Make sure you have all required software.
+
+*hicrep*
+
+Follow instructions to install from https://github.com/MonkeyLB/hicrep
+
+*hic-spector*
+
+```git clone http://github.com/gersteinlab/HiC-spector```
+
+*genomedisco*
+
+```git clone http://github.com/kundajelab/genomedisco```
 
 Input files
 ===
