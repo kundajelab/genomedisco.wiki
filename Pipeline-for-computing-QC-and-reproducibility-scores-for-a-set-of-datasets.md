@@ -1,5 +1,22 @@
-(GenomeDISCO, HiCRep, HiC Spector, QuASAR Rep, QuASAR QC)
+Overview
 ===
+
+Given a set of datasets, you will learn how to compute the quality of each dataset and how to compute the reproducibility of pairs of datasets.
+
+At the end you will obtain 2 files:
+- QC stats (QuASAR-QC)
+- Reproducibility stats (GenomeDISCO, HiCRep, HiC-Spector, QuASAR-Rep)
+
+Quick start
+======
+
+
+
+
+
+
+
+
 
 Let's walk through an example where we compute reproducibility using multiple methods. At the end of it, you will obtain a file that contains reproducibility computed using genome disco, hicrep and hic-spector. That way, you can inspect all three scores to get a complete picture.
 
@@ -34,4 +51,8 @@ HIC002	/srv/gsfs0/projects/snyder/oursu/software/git/public_genomedisco/genomedi
 HIC050	/srv/gsfs0/projects/snyder/oursu/software/git/public_genomedisco/genomedisco/paper_analysis/2017-02-05/all_methods/HIC050.res40000.gz
 ```
 - **Comparisons File**. A file describing your comparisons.  it should contain two columns:  the sample name for the first and second sample that you want to compare
+
+
+
+Pipeline for GenomeDISCO, HiCRep, HiC Spector, QuASAR Rep, QuASAR QC)
 
