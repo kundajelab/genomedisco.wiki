@@ -9,7 +9,39 @@ At the end you will obtain 2 files:
 
 Quick start
 ======
+coming
 
+Installation
+======
+You will need R (>= 3.4). You can download it here: https://www.r-project.org/
+
+``` 
+wget https://cran.cnr.berkeley.edu/src/base/R-3/R-3.4.1.tar.gz
+tar -zxvf R-3.4.1.tar.gz
+cd R-3.4.1
+./configure
+make
+```
+
+**HiCRep**
+
+Follow instructions to install from http://github.com/qunhualilab/hicrep
+
+**HiC-Spector**
+
+*hic-spector*
+
+```git clone http://github.com/gersteinlab/HiC-spector```
+
+*genomedisco*
+
+```git clone http://github.com/kundajelab/genomedisco```
+
+
+
+
+From before
+======
 
 
 
