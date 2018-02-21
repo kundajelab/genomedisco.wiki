@@ -1,1 +1,13 @@
-Welcome to the genomedisco wiki!
+**Jupyter notebooks reproducing the figures in the GenomeDISCO paper:**
+
+Figure 1
+
+Figure 2
+
+Figure 3
+
+[Figure 4 (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiChIP_analysis.ipynb)
+
+**All scripts**
+
+All commands used in this paper can be found in this [script](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/2017-12-20.analysis.sh).
