@@ -4,7 +4,7 @@ Figure 1
 
 Figure 2
 
-[Figure 3 (jupyter notebok)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
+[Figure 3 (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
 
 [Figure 4 (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiChIP_analysis.ipynb)
 
