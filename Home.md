@@ -4,27 +4,27 @@
 
 Figure 1
 
-- [Figure 1A (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-03__Figure1A.ipynb)
+- [Figure 1A](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-03__Figure1A.ipynb)
 
-- [Figure 1B (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
+- [Figure 1B](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
 
 Figure 2
 
-- [Figure 2 (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-05_plotSimulations.ipynb)
+- [Figure 2](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-05_plotSimulations.ipynb)
 
 Figure 3
 
-- [Figure 3A, B (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
+- [Figure 3A, B](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
 
 Figure 4
 
-- [Figure 4 (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiChIP_analysis.ipynb)
+- [Figure 4](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiChIP_analysis.ipynb)
 
 **SUPPLEMENTARY FIGURES**
 
 Supplementary Figure 1
 
-- [Supplementary Figure 1 (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-01-24_subsamplingAnalysis.ipynb)
+- [Supplementary Figure 1](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-01-24_subsamplingAnalysis.ipynb)
 
 **All scripts**
 
