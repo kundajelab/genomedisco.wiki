@@ -4,6 +4,8 @@ Figure 1
 
 Figure 2
 
+- [Figure 2](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-05_plotSimulations.ipynb)
+
 Figure 3
 
 - [Figure 3A, B (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
