@@ -1,4 +1,4 @@
-**Jupyter notebooks reproducing the figures in the GenomeDISCO paper:**
+# **Jupyter notebooks reproducing the figures in the GenomeDISCO paper:**
 
 **MAIN FIGURES**
 
@@ -14,6 +14,6 @@
 
 - [Supplementary Figure 1](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-01-24_subsamplingAnalysis.ipynb)
 
-**All scripts**
+# **All scripts**
 
 All commands used in this paper can be found in this [script](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/2017-12-20.analysis.sh).
