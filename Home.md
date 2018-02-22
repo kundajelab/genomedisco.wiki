@@ -2,9 +2,13 @@
 
 Figure 1
 
+- [Figure 1A (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-03__Figure1A.ipynb)
+
+- [Figure 1B (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
+
 Figure 2
 
-- [Figure 2](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-05_plotSimulations.ipynb)
+- [Figure 2 (jupyter notebook)](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-05_plotSimulations.ipynb)
 
 Figure 3
 
