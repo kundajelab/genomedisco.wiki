@@ -12,7 +12,17 @@
 
 **SUPPLEMENTARY FIGURES**
 
-- [Supplementary Figure 1](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-01-24_subsamplingAnalysis.ipynb)
+- [Supplementary Figure 1](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-01-24_simulationPlots.ipynb)
+
+- [Supplementary Figure 2](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-01-24_subsamplingAnalysis.ipynb)
+
+- [Supplementary Figure 3](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-08_ComputeDistDepCurves.ipynb)
+
+- [Supplementary Figure 4](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
+
+- [Supplementary Figure 5](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/2018-02-04__HiCData.ipynb)
+
+- [Supplementary Figure 6](https://github.com/kundajelab/genomedisco/blob/master/paper_analysis/2017-12-20/figures/plot_running_time_genomewide.R)
 
 # **All scripts**
 
